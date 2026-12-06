@@ -56,7 +56,7 @@
  "Apple'ın arka planda düzenli çalıştırdığı tarayıcıların bulup temizlediği tehditler; sonuçları sistem günlüğünden okunur.": "Threats found and removed by Apple's own background scanners; results are read from the system log.",
  "Apple'ın henüz imza yazmadığı yeni tehditler.": "New threats Apple has not written a signature for yet.",
  "Apple'ın kendi bakım komutları, tek tuşla": "Apple's own maintenance commands, one click each",
- "Apple'ın kendi koruması {} tarihinde bir {} tehdidi bildirdi.": "Apple's own protection reported a {1} threat on {0}.",
+ "Apple'ın kendi koruması {} tarihinde bir {} tehdidi bildirdi.": "Apple's own protection reported a threat ({2}) on {1}.",
  "Apple'ın zararlı yazılım imza güncellemeleri gecikebilir.": "Apple's malware signature updates may be delayed.",
  "Apple'ın zararlı yazılım kurallarıyla eşleşme yok.": "No match with Apple's malware rules.",
  "Araçlar kontrol ediliyor…": "Checking tools…",
@@ -890,7 +890,6 @@
  "{} dosya kontrol edildi": "{} files checked",
  "{} dosya taşınamadı: {}": "{} files could not be moved: {}",
  "{} düşük": "{} low",
- "{} farklı Apple tarayıcısı çalıştı, son çalışma {}.": "{} different Apple scanners ran, last run {}.",
  "{} farklı değişiklik zamanı görüldü.": "{} different modification times were seen.",
  "{} farklı program": "{} different programs",
  "{} farklı sunucuyla bağlantılı": "connected to {} different servers",
@@ -1100,5 +1099,13 @@
  "⚠ Önemli alan adları başka IP'ye yönlendiriliyor!": "⚠ Important domains are redirected to another IP!",
  "✓ Güncellendi": "✓ Updated",
  "✓ Güvenilir İşaretle": "✓ Mark as Trusted",
- "🔑 Yönetici şifresi ister (macOS penceresi)": "🔑 Asks for the administrator password (macOS dialog)"
+ "🔑 Yönetici şifresi ister (macOS penceresi)": "🔑 Asks for the administrator password (macOS dialog)",
+ "{} kayıt ·": "{} records ·",
+ "Değişenler arasında bir iç bileşenin imza kaydı var;": "Among the changes is the signature record of an inner component;",
+ "o bileşen yeniden imzalanmış veya güncellenmiş olabilir.": "that component may have been re-signed or updated.",
+ "{} farklı Apple tarayıcısı çalıştı, son çalışma {}. Tehdit bildirilmedi.": "{} different Apple scanners ran, last run {}. No threats reported.",
+ "{} farklı Apple tarayıcısı çalıştı, son çalışma {}. {} tehdit bildirildi.": "{} different Apple scanners ran, last run {}. {} threats reported.",
+ "App Store uygulamaları için macOS yönetici şifrenizi kendi penceresinde sorar;": "For App Store apps, macOS asks for your administrator password in its own window;",
+ "App Store uygulamaları için macOS yönetici şifrenizi kendi penceresinde soracak;": "For App Store apps, macOS will ask for your administrator password in its own window;",
+ "MySecure şifreyi görmez.": "MySecure never sees it."
 }
