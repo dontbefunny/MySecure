@@ -183,6 +183,17 @@ brew install --cask lulu blockblock oversight
 | [GrandPerspective](https://sourceforge.net/projects/grandperspectiv/) | Visual disk map (optional) | GPL-2.0 |
 | [DNSMonitor](https://github.com/objective-see/DNSMonitor) | DNS query log (optional) | GPL-3.0 |
 | [KnockKnock](https://github.com/objective-see/KnockKnock) | Startup-item inventory (optional) | GPL-3.0 |
+| [RansomWhere](https://github.com/objective-see/RansomWhere) | Stops programs that start encrypting your files (optional) | GPL-3.0 |
+| [WhatsYourSign](https://github.com/objective-see/WhatsYourSign) | Shows any file's signature from the Finder context menu (optional) | GPL-3.0 |
+| [Santa](https://github.com/northpolesec/santa) | Advanced: controls which programs may run; monitor mode by default (optional) | Apache-2.0 |
+| [Latest](https://github.com/mangerlahn/Latest) | Finds updates for apps installed outside Homebrew and the App Store (optional) | GPL-3.0 |
+| [Czkawka](https://github.com/qarmin/czkawka) | Finds duplicate files, similar photos, empty folders and broken files (optional) | MIT |
+| [KeePassXC](https://github.com/keepassxreboot/keepassxc) | Offline password manager (optional) | GPL-3.0 |
+| [Cryptomator](https://github.com/cryptomator/cryptomator) | Encrypts cloud folders before upload (optional) | GPL-3.0 |
+| [Vorta](https://github.com/borgbase/vorta) | Encrypted, versioned backups with BorgBackup (optional) | GPL-3.0 |
+| [Secretive](https://github.com/maxgoedjen/secretive) | Keeps SSH keys in the Secure Enclave, for developers (optional) | MIT |
+
+**How tools are picked.** Every tool in the Protection Center is open source, actively developed on GitHub, widely used by the community and installable with Homebrew. Each one adds something MySecure does not do itself, rather than duplicating it. MySecure never installs anything on its own: it copies the install command, and you run it in Terminal.
 
 MySecure also uses macOS's own tools: `codesign`, `spctl`, `log`, `systemextensionsctl`, `kmutil`, `softwareupdate`, `diskutil`, `tmutil` and others.
 

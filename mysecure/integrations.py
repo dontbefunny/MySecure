@@ -90,6 +90,60 @@ TOOLS = [
         "install": "brew install --cask knockknock", "repo": "https://github.com/objective-see/KnockKnock",
         "apps": ["/Applications/KnockKnock.app"], "procs": [],
     },
+    {
+        "key": "ransomwhere", "name": "RansomWhere", "by": "Objective-See", "license": "GPL-3.0", "tier": "isteğe bağlı",
+        "role": "Fidye yazılımı koruması: tanınmayan bir program dosyalarınızı hızla şifrelemeye başlarsa durdurur ve size sorar.",
+        "install": "brew install --cask ransomwhere", "repo": "https://github.com/objective-see/RansomWhere",
+        "apps": [f"{OS_DIR}/RansomWhere", "/Library/LaunchDaemons/com.objective-see.ransomwhere.plist"], "procs": ["RansomWhere"],
+    },
+    {
+        "key": "whatsyoursign", "name": "WhatsYourSign", "by": "Objective-See", "license": "GPL-3.0", "tier": "isteğe bağlı",
+        "role": "Finder'da sağ tık › Signing Info: bir dosyayı açmadan önce imzasını ve kimin yaptığını gösterir.",
+        "install": "brew install --cask whatsyoursign", "repo": "https://github.com/objective-see/WhatsYourSign",
+        "apps": ["/Applications/WhatsYourSign.app"], "procs": [],
+    },
+    {
+        "key": "santa", "name": "Santa", "by": "North Pole Security (Google'dan devam)", "license": "Apache-2.0", "tier": "isteğe bağlı",
+        "role": "İleri düzey: hangi programların çalışabileceğini denetler. Varsayılan izleme modunda engellemez, yalnızca kaydeder.",
+        "install": "brew install --cask santa", "repo": "https://github.com/northpolesec/santa",
+        "apps": ["/Applications/Santa.app"], "procs": ["santad", "com.northpolesec.santa.daemon"], "optional_running": True,
+    },
+    {
+        "key": "latest", "name": "Latest", "by": "Max Langer", "license": "GPL-3.0", "tier": "bakım",
+        "role": "App Store ve Homebrew dışında kurduğunuz uygulamaların (ör. web'den indirilenler) güncellemelerini bulur.",
+        "install": "brew install --cask latest", "repo": "https://github.com/mangerlahn/Latest",
+        "apps": ["/Applications/Latest.app"], "procs": [],
+    },
+    {
+        "key": "czkawka", "name": "Czkawka", "by": "qarmin", "license": "MIT", "tier": "bakım",
+        "role": "Kopya dosyaları, benzer fotoğrafları, boş klasörleri ve bozuk dosyaları bulur; silme kararı sizindir. Arayüz için: krokiet.",
+        "install": "brew install czkawka", "repo": "https://github.com/qarmin/czkawka",
+        "bins": ["czkawka_cli"],
+    },
+    {
+        "key": "keepassxc", "name": "KeePassXC", "by": "KeePassXC Team", "license": "GPL-3.0", "tier": "veri koruma",
+        "role": "Çevrimdışı parola yöneticisi: parolalarınızı bu Mac'te, şifreli bir dosyada saklar; buluta göndermez.",
+        "install": "brew install --cask keepassxc", "repo": "https://github.com/keepassxreboot/keepassxc",
+        "apps": ["/Applications/KeePassXC.app"], "procs": [],
+    },
+    {
+        "key": "cryptomator", "name": "Cryptomator", "by": "Skymatic", "license": "GPL-3.0", "tier": "veri koruma",
+        "role": "Bulut klasörlerinizi (iCloud, Dropbox, Google Drive) yüklemeden önce bu Mac'te şifreler.",
+        "install": "brew install --cask cryptomator", "repo": "https://github.com/cryptomator/cryptomator",
+        "apps": ["/Applications/Cryptomator.app"], "procs": [],
+    },
+    {
+        "key": "vorta", "name": "Vorta", "by": "BorgBase", "license": "GPL-3.0", "tier": "veri koruma",
+        "role": "Şifreli ve sürümlü yedekleme (BorgBackup arayüzü): dosya kaybına ve fidye yazılımına karşı ikinci güvence.",
+        "install": "brew install --cask vorta", "repo": "https://github.com/borgbase/vorta",
+        "apps": ["/Applications/Vorta.app"], "procs": [],
+    },
+    {
+        "key": "secretive", "name": "Secretive", "by": "Max Goedjen", "license": "MIT", "tier": "veri koruma",
+        "role": "Geliştiriciler için: SSH anahtarlarını Mac'in Secure Enclave çipinde saklar; anahtar kopyalanıp çalınamaz.",
+        "install": "brew install --cask secretive", "repo": "https://github.com/maxgoedjen/secretive",
+        "apps": ["/Applications/Secretive.app"], "procs": [],
+    },
 ]
 
 

@@ -410,3 +410,5 @@ html.native input, html.native pre, html.native .detail { user-select: text; -we
 .review-mod { cursor: pointer; display: flex; align-items: center; gap: 7px; }
 .review-mod .review-go { margin-left: auto; font-size: 12px; color: var(--muted); opacity: 0; transition: opacity .15s; }
 .review-mod:hover .review-go { opacity: 1; }
+
+.pick-note { margin: 4px 0 10px; line-height: 1.5; max-width: 900px; }

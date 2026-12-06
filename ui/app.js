@@ -790,8 +790,8 @@ const TSTATE = { ok: ["Etkin", "#34d399"], warn: ["Dikkat", "#facc15"], missing:
 function viewProtection() {
   const d = pc.data;
   if (!d) return `<div class="card empty"><div class="big">⏳</div><h3>Araçlar kontrol ediliyor…</h3></div>`;
-  const tiers = ["çekirdek", "önerilen", "bakım", "isteğe bağlı"];
-  const tierTitle = { "çekirdek": "Tarama motorları", "önerilen": "Gerçek zamanlı koruma (önerilen)", "bakım": "Bakım ve temizlik araçları", "isteğe bağlı": "İsteğe bağlı güvenlik araçları" };
+  const tiers = ["çekirdek", "önerilen", "isteğe bağlı", "veri koruma", "bakım"];
+  const tierTitle = { "çekirdek": "Tarama motorları", "önerilen": "Gerçek zamanlı koruma (önerilen)", "bakım": "Bakım ve temizlik araçları", "isteğe bağlı": "İsteğe bağlı güvenlik araçları", "veri koruma": "Veri koruma: parola, şifreleme, yedekleme" };
   const card = (t) => {
     const [sn, sc] = TSTATE[t.state];
     return `<div class="card tool ${t.state}">
@@ -805,7 +805,8 @@ function viewProtection() {
         <a class="btn sm ghost" href="${esc(t.repo)}" target="_blank" rel="noopener">GitHub ↗</a>
       </div></div>`;
   };
-  const toolsHTML = tiers.map((tr) => {
+  const pickNote = `<div class="subtitle pick-note">Buradaki araçlar şu ölçütlerle seçildi: açık kaynak lisanslı, GitHub'da aktif geliştirilen, toplulukta yaygın kullanılan ve Homebrew ile kurulabilen. Her biri MySecure'un yaptığı işin alternatifi değil, ona yeni bir yetenek ekliyor. MySecure hiçbirini kendiliğinden kurmaz; kurulum komutunu kopyalayıp Terminal'de siz çalıştırırsınız.</div>`;
+  const toolsHTML = pickNote + tiers.map((tr) => {
     const ts = d.tools.filter((t) => t.tier === tr);
     return ts.length ? `<div class="section-h" style="margin-top:6px">${tierTitle[tr]}</div><div class="tools">${ts.map(card).join("")}</div>` : "";
   }).join("");
