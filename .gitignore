@@ -1,0 +1,17 @@
+# Build output
+MySecure.app/
+stealth/CropHelper
+*.icns
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Local signing material (never commit)
+*.p12
+*.key
+*.cer
+signing/

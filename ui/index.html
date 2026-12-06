@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="mysecure-token" content="{{TOKEN}}">
+<title>MySecure</title>
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5 4 5.6v6.1c0 4.9 3.4 8.6 8 9.8 4.6-1.2 8-4.9 8-9.8V5.6L12 2.5Z" fill="url(#lg)"/><path d="m8.5 12 2.4 2.4 4.6-4.8" stroke="#0b0f17" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="lg" x1="4" y1="3" x2="20" y2="21"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs></svg>
+      </div>
+      <div>
+        <div class="brand-name">MySecure</div>
+        <div class="brand-sub">Mac Sağlık Merkezi</div>
+      </div>
+    </div>
+    <nav id="nav"></nav>
+    <div class="sidebar-foot" id="sidebar-foot"></div>
+    <div class="lang-switch" id="lang-switch" data-no-i18n><button data-lang="tr">Türkçe</button><button data-lang="en">English</button></div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <h1 id="page-title">Genel Bakış</h1>
+        <div class="subtitle" id="page-sub"></div>
+      </div>
+      <div class="top-actions">
+        <span class="task-msg" id="task-msg"></span>
+        <button class="btn ghost" id="btn-deep" title="Belgeler, Uygulamalar ve Application Support dahil">Derin Tarama</button>
+        <button class="btn primary" id="btn-quick">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          Hızlı Tarama
+        </button>
+      </div>
+    </header>
+    <section id="view" class="view"></section>
+  </main>
+</div>
+
+<div class="scan-overlay hidden" id="scan-overlay">
+  <div class="scan-card">
+    <div class="radar"><div class="sweep"></div><div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div><div class="dot"></div></div>
+    <div class="scan-title">Mac'iniz taranıyor</div>
+    <div class="scan-step" id="scan-step">Başlatılıyor…</div>
+    <div class="bar"><div class="bar-fill" id="scan-bar"></div></div>
+    <div class="scan-pct" id="scan-pct">0%</div>
+    <div class="scan-hint">Ekranı kapatabilirsiniz; tarama arka planda sürer.</div>
+  </div>
+</div>
+
+<div class="modal hidden" id="modal">
+  <div class="modal-card">
+    <h3 id="modal-title"></h3>
+    <p id="modal-body"></p>
+    <div class="modal-actions">
+      <button class="btn ghost" id="modal-cancel">Vazgeç</button>
+      <button class="btn danger" id="modal-ok">Onayla</button>
+    </div>
+  </div>
+</div>
+<div class="toasts" id="toasts"></div>
+<script src="/i18n.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
